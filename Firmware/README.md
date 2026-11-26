@@ -35,7 +35,7 @@ This mapping follows the net labels in `MIDI.kicad_sch`:
 6. Set **USB CDC On Boot** to **Enabled**.
 7. Upload `MIDI_Keyboard.ino`.
 
-Keep all touch pads untouched during the first half-second after startup while the firmware calibrates their idle readings.
+Keep all touch pads untouched for about 3 seconds after startup while the firmware calibrates their idle readings (40 samples per pad).
 
 ## Tuning touch sensitivity
 
